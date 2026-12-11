@@ -1,0 +1,4 @@
+1) Install Pillow: py -m pip install pillow
+2) Run desktop app: py barcode_logic_scanner.py
+3) Automatically scan/test all 100 images: py scan_all_barcodes.py
+Expected batch result: 100/100 SUCCESS; 0 FAILED

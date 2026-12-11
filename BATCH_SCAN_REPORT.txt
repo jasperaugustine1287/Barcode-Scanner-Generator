@@ -1,0 +1,20 @@
+BARCODE PACK AUTOMATIC SCAN REPORT
+==================================
+Barcode images generated: 100
+Products in catalogue: 100
+Automatic scan results: 100/100 successful
+Failures: 0
+
+CATEGORY COUNTS:
+- Beverages: 10
+- Clothes: 10
+- Cosmetics: 10
+- Electronics: 10
+- Food: 10
+- Fruits: 10
+- Home & Kitchen: 10
+- Sports: 10
+- Stationery: 10
+- Toys: 10
+
+Verification: All barcode images were decoded using the same image decoder used by the desktop scanner.

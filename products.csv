@@ -1,0 +1,101 @@
+﻿product_id,name,category,price_inr,barcode_file
+1,Basmati Rice 1kg,Food,145,barcodes/barcode_001_Basmati_Rice_1kg.png
+2,Wheat Flour 1kg,Food,48,barcodes/barcode_002_Wheat_Flour_1kg.png
+3,Masala Oats 500g,Food,110,barcodes/barcode_003_Masala_Oats_500g.png
+4,Salted Potato Chips,Food,20,barcodes/barcode_004_Salted_Potato_Chips.png
+5,Dark Chocolate Bar,Food,90,barcodes/barcode_005_Dark_Chocolate_Bar.png
+6,Peanut Butter 340g,Food,185,barcodes/barcode_006_Peanut_Butter_340g.png
+7,Tomato Ketchup 500g,Food,125,barcodes/barcode_007_Tomato_Ketchup_500g.png
+8,Instant Noodles Pack,Food,15,barcodes/barcode_008_Instant_Noodles_Pack.png
+9,Corn Flakes 500g,Food,175,barcodes/barcode_009_Corn_Flakes_500g.png
+10,Mixed Dal 1kg,Food,135,barcodes/barcode_010_Mixed_Dal_1kg.png
+11,Bluetooth Speaker,Electronics,1499,barcodes/barcode_011_Bluetooth_Speaker.png
+12,Wireless Mouse,Electronics,599,barcodes/barcode_012_Wireless_Mouse.png
+13,USB-C Cable 1m,Electronics,299,barcodes/barcode_013_USB_C_Cable_1m.png
+14,Power Bank 10000mAh,Electronics,1299,barcodes/barcode_014_Power_Bank_10000mAh.png
+15,LED Bulb 9W,Electronics,120,barcodes/barcode_015_LED_Bulb_9W.png
+16,Wired Earphones,Electronics,399,barcodes/barcode_016_Wired_Earphones.png
+17,Computer Keyboard,Electronics,799,barcodes/barcode_017_Computer_Keyboard.png
+18,Smartphone Charger,Electronics,699,barcodes/barcode_018_Smartphone_Charger.png
+19,USB Flash Drive 32GB,Electronics,449,barcodes/barcode_019_USB_Flash_Drive_32GB.png
+20,Desk Fan,Electronics,1599,barcodes/barcode_020_Desk_Fan.png
+21,Apple 1kg,Fruits,180,barcodes/barcode_021_Apple_1kg.png
+22,Banana 1 Dozen,Fruits,60,barcodes/barcode_022_Banana_1_Dozen.png
+23,Orange 1kg,Fruits,90,barcodes/barcode_023_Orange_1kg.png
+24,Mango 1kg,Fruits,140,barcodes/barcode_024_Mango_1kg.png
+25,Green Grapes 500g,Fruits,75,barcodes/barcode_025_Green_Grapes_500g.png
+26,Watermelon 1 Piece,Fruits,55,barcodes/barcode_026_Watermelon_1_Piece.png
+27,Pomegranate 1kg,Fruits,220,barcodes/barcode_027_Pomegranate_1kg.png
+28,Papaya 1 Piece,Fruits,50,barcodes/barcode_028_Papaya_1_Piece.png
+29,Pineapple 1 Piece,Fruits,65,barcodes/barcode_029_Pineapple_1_Piece.png
+30,Guava 1kg,Fruits,80,barcodes/barcode_030_Guava_1kg.png
+31,Aloe Vera Face Gel,Cosmetics,149,barcodes/barcode_031_Aloe_Vera_Face_Gel.png
+32,Moisturising Cream 100ml,Cosmetics,220,barcodes/barcode_032_Moisturising_Cream_100ml.png
+33,Sunscreen SPF 50,Cosmetics,399,barcodes/barcode_033_Sunscreen_SPF_50.png
+34,Herbal Shampoo 180ml,Cosmetics,175,barcodes/barcode_034_Herbal_Shampoo_180ml.png
+35,Coconut Hair Oil 200ml,Cosmetics,125,barcodes/barcode_035_Coconut_Hair_Oil_200ml.png
+36,Face Wash 100ml,Cosmetics,160,barcodes/barcode_036_Face_Wash_100ml.png
+37,Lip Balm Strawberry,Cosmetics,99,barcodes/barcode_037_Lip_Balm_Strawberry.png
+38,Body Lotion 200ml,Cosmetics,249,barcodes/barcode_038_Body_Lotion_200ml.png
+39,Neem Soap 100g,Cosmetics,45,barcodes/barcode_039_Neem_Soap_100g.png
+40,Talcum Powder 100g,Cosmetics,110,barcodes/barcode_040_Talcum_Powder_100g.png
+41,Cotton T-Shirt Small,Clothes,399,barcodes/barcode_041_Cotton_T_Shirt_Small.png
+42,Cotton T-Shirt Medium,Clothes,399,barcodes/barcode_042_Cotton_T_Shirt_Medium.png
+43,Cotton T-Shirt Large,Clothes,399,barcodes/barcode_043_Cotton_T_Shirt_Large.png
+44,Denim Jeans 32,Clothes,1199,barcodes/barcode_044_Denim_Jeans_32.png
+45,Denim Jeans 34,Clothes,1199,barcodes/barcode_045_Denim_Jeans_34.png
+46,Formal Shirt Medium,Clothes,899,barcodes/barcode_046_Formal_Shirt_Medium.png
+47,Casual Kurta Medium,Clothes,699,barcodes/barcode_047_Casual_Kurta_Medium.png
+48,Sports Shorts Medium,Clothes,449,barcodes/barcode_048_Sports_Shorts_Medium.png
+49,Cotton Socks Pair,Clothes,99,barcodes/barcode_049_Cotton_Socks_Pair.png
+50,Baseball Cap,Clothes,249,barcodes/barcode_050_Baseball_Cap.png
+51,Mineral Water 1L,Beverages,20,barcodes/barcode_051_Mineral_Water_1L.png
+52,Orange Juice 1L,Beverages,120,barcodes/barcode_052_Orange_Juice_1L.png
+53,Apple Juice 1L,Beverages,125,barcodes/barcode_053_Apple_Juice_1L.png
+54,Cold Coffee 200ml,Beverages,35,barcodes/barcode_054_Cold_Coffee_200ml.png
+55,Green Tea 25 Bags,Beverages,160,barcodes/barcode_055_Green_Tea_25_Bags.png
+56,Filter Coffee 200g,Beverages,190,barcodes/barcode_056_Filter_Coffee_200g.png
+57,Lemon Iced Tea 500ml,Beverages,45,barcodes/barcode_057_Lemon_Iced_Tea_500ml.png
+58,Mango Drink 500ml,Beverages,35,barcodes/barcode_058_Mango_Drink_500ml.png
+59,Coconut Water 200ml,Beverages,40,barcodes/barcode_059_Coconut_Water_200ml.png
+60,Buttermilk 500ml,Beverages,25,barcodes/barcode_060_Buttermilk_500ml.png
+61,Stainless Steel Bottle,Home & Kitchen,350,barcodes/barcode_061_Stainless_Steel_Bottle.png
+62,Ceramic Coffee Mug,Home & Kitchen,180,barcodes/barcode_062_Ceramic_Coffee_Mug.png
+63,Lunch Box 800ml,Home & Kitchen,299,barcodes/barcode_063_Lunch_Box_800ml.png
+64,Nonstick Frying Pan,Home & Kitchen,799,barcodes/barcode_064_Nonstick_Frying_Pan.png
+65,Dinner Plate Set,Home & Kitchen,499,barcodes/barcode_065_Dinner_Plate_Set.png
+66,Cotton Bath Towel,Home & Kitchen,299,barcodes/barcode_066_Cotton_Bath_Towel.png
+67,Plastic Storage Box,Home & Kitchen,220,barcodes/barcode_067_Plastic_Storage_Box.png
+68,Floor Cleaning Mop,Home & Kitchen,399,barcodes/barcode_068_Floor_Cleaning_Mop.png
+69,LED Desk Lamp,Home & Kitchen,650,barcodes/barcode_069_LED_Desk_Lamp.png
+70,Insulated Flask 750ml,Home & Kitchen,599,barcodes/barcode_070_Insulated_Flask_750ml.png
+71,A5 Notebook 200 Pages,Stationery,80,barcodes/barcode_071_A5_Notebook_200_Pages.png
+72,Blue Ball Pen,Stationery,10,barcodes/barcode_072_Blue_Ball_Pen.png
+73,HB Pencil Pack of 10,Stationery,45,barcodes/barcode_073_HB_Pencil_Pack_of_10.png
+74,Geometry Box,Stationery,120,barcodes/barcode_074_Geometry_Box.png
+75,Permanent Marker Black,Stationery,35,barcodes/barcode_075_Permanent_Marker_Black.png
+76,Sticky Notes Pack,Stationery,55,barcodes/barcode_076_Sticky_Notes_Pack.png
+77,A4 Paper Ream,Stationery,280,barcodes/barcode_077_A4_Paper_Ream.png
+78,Colour Pencil Set,Stationery,150,barcodes/barcode_078_Colour_Pencil_Set.png
+79,Glue Stick 15g,Stationery,30,barcodes/barcode_079_Glue_Stick_15g.png
+80,Plastic Ruler 30cm,Stationery,20,barcodes/barcode_080_Plastic_Ruler_30cm.png
+81,Cricket Tennis Ball,Sports,60,barcodes/barcode_081_Cricket_Tennis_Ball.png
+82,Football Size 5,Sports,599,barcodes/barcode_082_Football_Size_5.png
+83,Badminton Racket,Sports,799,barcodes/barcode_083_Badminton_Racket.png
+84,Skipping Rope,Sports,149,barcodes/barcode_084_Skipping_Rope.png
+85,Yoga Mat,Sports,499,barcodes/barcode_085_Yoga_Mat.png
+86,Gym Hand Gripper,Sports,199,barcodes/barcode_086_Gym_Hand_Gripper.png
+87,Basketball Size 7,Sports,899,barcodes/barcode_087_Basketball_Size_7.png
+88,Sports Water Bottle,Sports,199,barcodes/barcode_088_Sports_Water_Bottle.png
+89,Table Tennis Balls 6 Pack,Sports,99,barcodes/barcode_089_Table_Tennis_Balls_6_Pack.png
+90,Wrist Sweatband Pair,Sports,120,barcodes/barcode_090_Wrist_Sweatband_Pair.png
+91,Building Blocks Set,Toys,499,barcodes/barcode_091_Building_Blocks_Set.png
+92,Toy Car Die Cast,Toys,149,barcodes/barcode_092_Toy_Car_Die_Cast.png
+93,Teddy Bear Small,Toys,299,barcodes/barcode_093_Teddy_Bear_Small.png
+94,Wooden Puzzle,Toys,249,barcodes/barcode_094_Wooden_Puzzle.png
+95,Remote Control Car,Toys,1299,barcodes/barcode_095_Remote_Control_Car.png
+96,Colourful Yo-Yo,Toys,79,barcodes/barcode_096_Colourful_Yo_Yo.png
+97,Doll Set,Toys,399,barcodes/barcode_097_Doll_Set.png
+98,Toy Train Set,Toys,899,barcodes/barcode_098_Toy_Train_Set.png
+99,Rubik Cube 3x3,Toys,120,barcodes/barcode_099_Rubik_Cube_3x3.png
+100,Kids Drawing Kit,Toys,199,barcodes/barcode_100_Kids_Drawing_Kit.png
